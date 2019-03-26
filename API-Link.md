@@ -23,7 +23,8 @@ https://sendgrid.com/
 https://github.com/sendgrid/sendgrid-ruby
 https://github.com/sendgrid/sendgrid-ruby
 
-- Notes:  ne pas oblier enlever la key 
+
+- Notes:  prendre template et mettre les {{nbgkfj}} 
 
 #### Google Maps
 * [Link]
