@@ -28,6 +28,8 @@ https://developers.google.com/maps/documentation/javascript/adding-a-google-map
 - Notes:
 
 #### Slack
-* [Link] https://api.slack.com/incoming-webhooks
+* [Link]
+ https://api.slack.com/incoming-webhooks
 https://github.com/stevenosloan/slack-notifier
+
 - Notes: 
