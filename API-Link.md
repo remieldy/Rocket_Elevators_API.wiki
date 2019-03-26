@@ -8,6 +8,9 @@
 
 #### imb watson
 * [Link]
+https://github.com/suchowan/watson-api-client
+https://www.rubydoc.info/gems/watson-api-client
+
 - Notes:
 
 #### dropbox
