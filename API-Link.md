@@ -3,8 +3,11 @@
 - Notes:
 
 #### zendesk
-* [Link]
-- Notes:
+* [Link] 
+https://sendgrid.com/
+https://github.com/sendgrid/sendgrid-ruby
+
+- Notes: ne pas oblier enlever la key 
 
 #### imb watson
 * [Link]
