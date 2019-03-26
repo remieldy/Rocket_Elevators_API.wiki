@@ -4,10 +4,7 @@
 
 #### zendesk
 * [Link] 
-https://sendgrid.com/
-https://github.com/sendgrid/sendgrid-ruby
-
-- Notes: ne pas oblier enlever la key 
+- Notes:
 
 #### imb watson
 * [Link]
@@ -19,7 +16,10 @@ https://github.com/sendgrid/sendgrid-ruby
 
 #### SendGrid
 * [Link]
-- Notes:
+https://sendgrid.com/
+https://github.com/sendgrid/sendgrid-ruby
+
+- Notes:  ne pas oblier enlever la key 
 
 #### Google Maps
 * [Link]
