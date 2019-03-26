@@ -23,6 +23,8 @@ https://github.com/sendgrid/sendgrid-ruby
 
 #### Google Maps
 * [Link]
+https://developers.google.com/maps/documentation/javascript/adding-a-google-map
+
 - Notes:
 
 #### Slack
