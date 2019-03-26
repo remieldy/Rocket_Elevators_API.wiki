@@ -24,3 +24,8 @@ https://github.com/sendgrid/sendgrid-ruby
 #### Google Maps
 * [Link]
 - Notes:
+
+#### Slack
+* [Link] https://api.slack.com/incoming-webhooks
+https://github.com/stevenosloan/slack-notifier
+- Notes: 
